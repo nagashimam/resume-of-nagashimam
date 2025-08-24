@@ -9,13 +9,12 @@ interface Article {
 }
 
 @Component({
-  selector: 'app-self-introduction',
-  standalone: true,
-  // TODO: angular.devの設定を加えるとどのように挙動が変わるか確認
-  // https://angular.dev/guide/routing/router-tutorial#identify-the-active-route
-  imports: [RouterLink],
-  templateUrl: './self-introduction.component.html',
-  styleUrl: './self-introduction.component.scss',
+    selector: 'app-self-introduction',
+    // TODO: angular.devの設定を加えるとどのように挙動が変わるか確認
+    // https://angular.dev/guide/routing/router-tutorial#identify-the-active-route
+    imports: [RouterLink],
+    templateUrl: './self-introduction.component.html',
+    styleUrl: './self-introduction.component.scss'
 })
 export class SelfIntroductionComponent implements OnInit {
   public newArticles: Article[] = [];
